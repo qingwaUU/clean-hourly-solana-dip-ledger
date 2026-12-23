@@ -1,5 +1,9 @@
 # Clean Hourly Solana Dip Ledger
 
+[![make.fun · u-luna-dev-clean-hourly-solana-06360413](https://make.fun/badge/u-luna-dev-clean-hourly-solana-06360413.svg)](https://make.fun/bounty/u-luna-dev-clean-hourly-solana-06360413?utm_source=github&utm_medium=readme&utm_campaign=u-luna-dev-clean-hourly-solana-06360413)
+[![rank](https://make.fun/badge/u-luna-dev-clean-hourly-solana-06360413/qingwaUU/clean-hourly-solana-dip-ledger/rank.svg)](https://make.fun/bounty/u-luna-dev-clean-hourly-solana-06360413/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-luna-dev-clean-hourly-solana-06360413)
+[![reward](https://make.fun/badge/u-luna-dev-clean-hourly-solana-06360413/qingwaUU/clean-hourly-solana-dip-ledger/reward.svg)](https://make.fun/bounty/u-luna-dev-clean-hourly-solana-06360413?utm_source=github&utm_medium=readme&utm_campaign=u-luna-dev-clean-hourly-solana-06360413)
+
 [![Last commit](https://img.shields.io/github/last-commit/qingwaUU/clean-hourly-solana-dip-ledger)](https://github.com/qingwaUU/clean-hourly-solana-dip-ledger)
 [![License](https://img.shields.io/github/license/qingwaUU/clean-hourly-solana-dip-ledger)](https://github.com/qingwaUU/clean-hourly-solana-dip-ledger)
 
